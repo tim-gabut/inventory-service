@@ -1,0 +1,6 @@
+[versions]
+record-builder = "47"
+
+[libraries]
+record-builder-core = { group = "io.soabase.record-builder", name = "record-builder-core", version.ref = "record-builder" }
+record-builder-processor = { group = "io.soabase.record-builder", name = "record-builder-processor", version.ref = "record-builder" }
